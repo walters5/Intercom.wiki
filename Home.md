@@ -11,16 +11,18 @@ We chose to build an intercom system for our project. This intercom will be mod
 We are currently in the design phase of our project. So far we have came up with some musts, should haves and may haves, as well as a rough sketch of the schematic.
 
 **Must**
-* 1 main unit and 2 additional units
-* Microphone
-* Speakers
+* 2 communicable intercom units
+* Microphone on each unit
+* Speaker on each unit
+* Push to talk button on each unit
 * Intercom Identification
 * Volume Control
+* Use of a microprocessor
 
 **Should**
-* More intercoms
-* Multi-talk
+* 2+ communicable intercom units 
+* Multi-talk/Broadcast with individually selectable communication
 
 **May**
-* Wireless
-* LCD (Touch)
+* Wireless communication between all units
+* LCD (Touch) display
