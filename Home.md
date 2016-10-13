@@ -17,7 +17,7 @@ We are currently in the design phase of our project. So far we have came up with
 * Push to talk button on each unit
 * Intercom Identification
 * Volume Control
-* Use of a microprocessor
+* Use of a microcontroller
 
 **Should**
 * 2+ communicable intercom units 
