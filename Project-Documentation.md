@@ -8,4 +8,4 @@
 
 [T-6 Decision Matrix](https://docs.google.com/document/d/1ZtuLKQokB4DMdAZ0phJqrxZdMnb2Ty5nMhb_5Rm7Eck/edit)
 
-[Design Log](https://docs.google.com/document/d/1R6mZ5IuhLqzEYTIJ8MbWNqwx_eQW8xR-ptBjcwbFylg/edit)
+[T-6 Design Log](https://docs.google.com/document/d/1R6mZ5IuhLqzEYTIJ8MbWNqwx_eQW8xR-ptBjcwbFylg/edit)
