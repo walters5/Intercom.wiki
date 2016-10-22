@@ -6,6 +6,6 @@
 
 [T-6 Rough Design Architecture](https://github.com/walters5/Intercom/blob/master/T-6%20Rough%20Design%20Architecture.docx)
 
-[T-6 Decision Matrix](https://docs.google.com/document/d/1ZtuLKQokB4DMdAZ0phJqrxZdMnb2Ty5nMhb_5Rm7Eck/edit)
+[T-6 Decision Matrix](https://github.com/walters5/Intercom/blob/master/T-6%20Decision%20Matrix%20for%20Intercom.docx)
 
 [T-6 Design Log](https://docs.google.com/document/d/1R6mZ5IuhLqzEYTIJ8MbWNqwx_eQW8xR-ptBjcwbFylg/edit)
