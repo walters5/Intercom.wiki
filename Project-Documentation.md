@@ -17,3 +17,11 @@
 [Si3000 Audio Codec Datasheet](https://github.com/walters5/Intercom/blob/master/Si3000%20Audio%20Codec%20Datasheet.pdf)
 
 ## Weekly Reports
+
+[Week 2: 10/08/2016](https://github.com/walters5/Intercom/blob/master/Weekly%20Project%20Report%20(WK%202).docx)
+
+[Week 3: 10/15/2016](https://github.com/walters5/Intercom/blob/master/Weekly%20Project%20Report%20(WK%203).docx)
+
+[Week 4: 10/22/2016](https://github.com/walters5/Intercom/blob/master/Weekly%20Project%20Report%20(WK%204).docx)
+
+[Week 5: 10/29/2016](https://github.com/walters5/Intercom/blob/master/Weekly%20Project%20Report%20(WK%205).docx)
