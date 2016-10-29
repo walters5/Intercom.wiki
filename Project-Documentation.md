@@ -12,4 +12,8 @@
 
 [T-6 Product Design Specification](https://github.com/walters5/Intercom/blob/master/T-6%20Product%20Design%20Specification_2.docx)
 
+[STM32L053R8 Datasheet](https://github.com/walters5/Intercom/blob/master/STM32L053R8%20Datasheet.pdf)
+
+[Si3000 Audio Codec Datasheet](https://github.com/walters5/Intercom/blob/master/Si3000%20Audio%20Codec%20Datasheet.pdf)
+
 ## Weekly Reports
