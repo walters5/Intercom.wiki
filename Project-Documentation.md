@@ -14,6 +14,8 @@
 
 [T-6 Schematic](https://github.com/walters5/Intercom/blob/master/intercom_reva_2.pdf)
 
+[T-6 Project Management](https://github.com/walters5/Intercom/blob/master/T6-Project%20Management.mpp)
+
 [STM32L053R8 Datasheet](https://github.com/walters5/Intercom/blob/master/STM32L053R8%20Datasheet.pdf)
 
 [Si3000 Audio Codec Datasheet](https://github.com/walters5/Intercom/blob/master/Si3000%20Audio%20Codec%20Datasheet.pdf)
