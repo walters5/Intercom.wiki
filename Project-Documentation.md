@@ -29,3 +29,7 @@
 [Week 4: 10/22/2016](https://github.com/walters5/Intercom/blob/master/Weekly%20Project%20Report%20(WK%204).docx)
 
 [Week 5: 10/29/2016](https://github.com/walters5/Intercom/blob/master/Weekly%20Project%20Report%20(WK%205).docx)
+
+[Week 6: 11/05/2016](https://github.com/walters5/Intercom/blob/master/Weekly%20Project%20Report%20(WK%206).docx)
+
+[Week 7: 11/12/2016](https://github.com/walters5/Intercom/blob/master/Weekly%20Project%20Report%20(WK%207).docx)
