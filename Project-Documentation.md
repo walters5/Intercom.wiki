@@ -20,6 +20,8 @@
 
 [Si3000 Audio Codec Datasheet](https://github.com/walters5/Intercom/blob/master/Si3000%20Audio%20Codec%20Datasheet.pdf)
 
+[T-6 HW5 System Design & Modeling](https://github.com/walters5/Intercom/blob/master/HW%20_5%20System%20Design%20and%20Modeling.docx)
+
 ## Weekly Reports
 
 [Week 2: 10/08/2016](https://github.com/walters5/Intercom/blob/master/Weekly%20Project%20Report%20(WK%202).docx)
