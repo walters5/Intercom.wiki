@@ -16,11 +16,12 @@
 
 [T-6 Project Management](https://github.com/walters5/Intercom/blob/master/T6-Project%20Management.mpp)
 
+[T-6 HW5 System Design & Modeling](https://github.com/walters5/Intercom/blob/master/HW%20_5%20System%20Design%20and%20Modeling.docx)
+
 [STM32L053R8 Datasheet](https://github.com/walters5/Intercom/blob/master/STM32L053R8%20Datasheet.pdf)
 
 [Si3000 Audio Codec Datasheet](https://github.com/walters5/Intercom/blob/master/Si3000%20Audio%20Codec%20Datasheet.pdf)
 
-[T-6 HW5 System Design & Modeling](https://github.com/walters5/Intercom/blob/master/HW%20_5%20System%20Design%20and%20Modeling.docx)
 
 ## Weekly Reports
 
