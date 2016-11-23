@@ -18,7 +18,7 @@
 
 [T06 HW5 System Design & Modeling](https://github.com/walters5/Intercom/blob/master/T06%20HW%20_5%20System%20Design%20and%20Modeling.docx)
 
-[T06 Test Plan](https://github.com/walters5/Intercom/blob/master/T-6%20Test%20plan.docx)
+[T06 Test Plan](https://github.com/walters5/Intercom/blob/master/T06%20Test%20plan.docx)
 
 [STM32L053R8 Datasheet](https://github.com/walters5/Intercom/blob/master/Datasheets/STM32L053R8%20Datasheet.pdf)
 
