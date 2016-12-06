@@ -20,6 +20,8 @@
 
 [T06 Test Plan](https://github.com/walters5/Intercom/blob/master/T06%20Test%20plan.docx)
 
+[T06 BOM](https://github.com/walters5/Intercom/blob/master/T-06%20BOM.xlsx)
+
 [STM32L053R8 Datasheet](https://github.com/walters5/Intercom/blob/master/Datasheets/STM32L053R8%20Datasheet.pdf)
 
 [Si3000 Audio Codec Datasheet](https://github.com/walters5/Intercom/blob/master/Datasheets/Si3000%20Audio%20Codec%20Datasheet.pdf)
