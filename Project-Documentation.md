@@ -22,9 +22,20 @@
 
 [T06 BOM](https://github.com/walters5/Intercom/blob/master/T-06%20BOM.xlsx)
 
-[STM32L053R8 Datasheet](https://github.com/walters5/Intercom/blob/master/Datasheets/STM32L053R8%20Datasheet.pdf)
+## Datasheets
+[Microcontroller](https://github.com/walters5/Intercom/blob/master/Datasheets/STM32L053R8%20Datasheet.pdf)
 
-[Si3000 Audio Codec Datasheet](https://github.com/walters5/Intercom/blob/master/Datasheets/Si3000%20Audio%20Codec%20Datasheet.pdf)
+[Audio Codec](https://github.com/walters5/Intercom/blob/master/Datasheets/Si3000%20Audio%20Codec%20Datasheet.pdf)
+
+[Differential Line Driver](https://github.com/walters5/Intercom/blob/master/Differential%20Line%20Driver%20(SN65KVDM050).pdf)
+
+[Microphone Receiver](https://github.com/walters5/Intercom/blob/master/Differential%20Line%20Driver%20(SN65KVDM050).pdf)
+
+[Octal Bus Transceiver](https://github.com/walters5/Intercom/blob/master/Octal%20Bus%20Transceiver%20(SN74LV245).pdf)
+
+[Speaker](https://github.com/walters5/Intercom/blob/master/Speaker%20AST-030C0MR-R.pdf)
+
+[Voltage Regulator](https://github.com/walters5/Intercom/blob/master/Voltage%20Regulator%20(NCP1117ST3).PDF)
 
 
 ## Weekly Reports
