@@ -14,6 +14,8 @@
 
 [T06 Schematic](https://github.com/walters5/Intercom/blob/master/Schematics/T06-SCHEMATIC-INTERCOM-REVA.pdf)
 
+[T06 PCB Layout Gerbers](https://github.com/walters5/Intercom/blob/master/PCB%20Layout/T06-PCB%20Gerbers-Intercom-RevA.pdf) 
+
 [T06 Project Management](https://github.com/walters5/Intercom/blob/master/T06-Project%20Management.mpp)
 
 [T06 HW5 System Design & Modeling](https://github.com/walters5/Intercom/blob/master/T06%20HW%20_5%20System%20Design%20and%20Modeling.docx)
