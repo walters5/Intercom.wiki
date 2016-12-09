@@ -12,7 +12,7 @@
 
 [T06 Product Design Specification](https://github.com/walters5/Intercom/blob/master/T06%20Product%20Design%20Specification_2.docx)
 
-[T06 Schematic](https://github.com/walters5/Intercom/blob/master/Schematics/intercom_reva_2.pdf)
+[T06 Schematic](https://github.com/walters5/Intercom/blob/master/Schematics/T06-SCHEMATIC-INTERCOM-REVA.pdf)
 
 [T06 Project Management](https://github.com/walters5/Intercom/blob/master/T06-Project%20Management.mpp)
 
